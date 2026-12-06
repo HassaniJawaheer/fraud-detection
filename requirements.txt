@@ -1,0 +1,5 @@
+-r requirements-api.txt
+kedro==1.0.0
+optuna==4.3.0
+pytest==8.3.5
+httpx==0.28.1

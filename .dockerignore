@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!requirements-api.txt
+!src/
+!src/fraud_detection/
+!src/fraud_detection/*.py
+!artifacts/
+!artifacts/model.ubj
+!artifacts/metadata.json

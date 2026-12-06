@@ -1,0 +1,10 @@
+.venv/
+.venv-docker/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+data/
+artifacts/model.ubj
+conf/local/*
+!conf/local/.gitkeep
+logs/

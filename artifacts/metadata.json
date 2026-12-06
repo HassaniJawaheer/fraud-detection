@@ -1,0 +1,232 @@
+{
+  "model_version": "20261206T164221408546Z",
+  "created_at": "2026-12-06T16:42:21.408546+00:00",
+  "python_version": "3.12.16",
+  "features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "threshold": 0.5,
+  "score_calibrated": false,
+  "dataset": {
+    "openml_id": 1597,
+    "name": "ULB Credit Card Fraud Detection"
+  },
+  "seed": 42,
+  "split": {
+    "train": {
+      "rows": 199364,
+      "frauds": 344
+    },
+    "validation": {
+      "rows": 42721,
+      "frauds": 74
+    },
+    "test": {
+      "rows": 42722,
+      "frauds": 74
+    }
+  },
+  "training_parameters": {
+    "data_path": "data/raw/creditcard.csv",
+    "artifact_dir": "artifacts",
+    "seed": 42,
+    "threshold": 0.5,
+    "n_trials": 10,
+    "timeout": 300,
+    "n_jobs": 2
+  },
+  "versions": {
+    "xgboost-cpu": "3.0.2",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "optuna": "4.3.0",
+    "kedro": "1.0.0"
+  },
+  "hyperparameters": {
+    "tree_method": "hist",
+    "device": "cpu",
+    "random_state": 42,
+    "n_jobs": 2,
+    "scale_pos_weight": 578.546511627907,
+    "objective": "binary:logistic",
+    "eval_metric": "aucpr",
+    "max_depth": 5,
+    "learning_rate": 0.17244932349602243,
+    "min_child_weight": 1.7964325184672756,
+    "subsample": 0.7587948587257435,
+    "colsample_bytree": 0.7135681866731614,
+    "reg_lambda": 2.1150972021685583,
+    "n_estimators": 201
+  },
+  "validation_average_precision": 0.8293565101044788,
+  "trials": [
+    {
+      "number": 0,
+      "value": 0.8282314805775198,
+      "params": {
+        "max_depth": 4,
+        "learning_rate": 0.18214744423753768,
+        "min_child_weight": 7.587945476302646,
+        "subsample": 0.8795975452591109,
+        "colsample_bytree": 0.7468055921327309,
+        "reg_lambda": 1.4321698289111515
+      },
+      "n_estimators": 163,
+      "duration_seconds": 2.227909
+    },
+    {
+      "number": 1,
+      "value": 0.6673473277273642,
+      "params": {
+        "max_depth": 3,
+        "learning_rate": 0.15515699235673208,
+        "min_child_weight": 6.41003510568888,
+        "subsample": 0.9124217733388136,
+        "colsample_bytree": 0.7061753482887407,
+        "reg_lambda": 9.330606024425668
+      },
+      "n_estimators": 31,
+      "duration_seconds": 0.885797
+    },
+    {
+      "number": 2,
+      "value": 0.6542220602457371,
+      "params": {
+        "max_depth": 6,
+        "learning_rate": 0.04488170057528786,
+        "min_child_weight": 2.636424704863906,
+        "subsample": 0.7550213529560301,
+        "colsample_bytree": 0.7912726728878613,
+        "reg_lambda": 3.347776308515933
+      },
+      "n_estimators": 69,
+      "duration_seconds": 1.488145
+    },
+    {
+      "number": 3,
+      "value": 0.6514982064727608,
+      "params": {
+        "max_depth": 4,
+        "learning_rate": 0.05212757105574501,
+        "min_child_weight": 6.506676052501415,
+        "subsample": 0.7418481581956126,
+        "colsample_bytree": 0.7876433945605654,
+        "reg_lambda": 2.324672848950434
+      },
+      "n_estimators": 8,
+      "duration_seconds": 0.716413
+    },
+    {
+      "number": 4,
+      "value": 0.6748498340896568,
+      "params": {
+        "max_depth": 4,
+        "learning_rate": 0.13305603957582046,
+        "min_child_weight": 2.7970640394252375,
+        "subsample": 0.8542703315240835,
+        "colsample_bytree": 0.8777243706586128,
+        "reg_lambda": 1.1128853174905728
+      },
+      "n_estimators": 20,
+      "duration_seconds": 0.861507
+    },
+    {
+      "number": 5,
+      "value": 0.6554957323617816,
+      "params": {
+        "max_depth": 5,
+        "learning_rate": 0.04145888049589408,
+        "min_child_weight": 1.5854643368675156,
+        "subsample": 0.984665661176,
+        "colsample_bytree": 0.9896896099223678,
+        "reg_lambda": 6.432759992849893
+      },
+      "n_estimators": 54,
+      "duration_seconds": 1.190221
+    },
+    {
+      "number": 6,
+      "value": 0.6561214950139044,
+      "params": {
+        "max_depth": 4,
+        "learning_rate": 0.036107229235080446,
+        "min_child_weight": 7.158097238609412,
+        "subsample": 0.8320457481218804,
+        "colsample_bytree": 0.7366114704534336,
+        "reg_lambda": 3.1273530367803706
+      },
+      "n_estimators": 52,
+      "duration_seconds": 1.094976
+    },
+    {
+      "number": 7,
+      "value": 0.6892639692891912,
+      "params": {
+        "max_depth": 3,
+        "learning_rate": 0.16839076979463405,
+        "min_child_weight": 3.3290198344001523,
+        "subsample": 0.8987566853061946,
+        "colsample_bytree": 0.7935133228268233,
+        "reg_lambda": 3.3118298880723813
+      },
+      "n_estimators": 45,
+      "duration_seconds": 1.02579
+    },
+    {
+      "number": 8,
+      "value": 0.6627350265453467,
+      "params": {
+        "max_depth": 5,
+        "learning_rate": 0.042601457381983523,
+        "min_child_weight": 9.726261649881026,
+        "subsample": 0.9325398470083344,
+        "colsample_bytree": 0.9818496824692567,
+        "reg_lambda": 7.849235338159358
+      },
+      "n_estimators": 30,
+      "duration_seconds": 0.963113
+    },
+    {
+      "number": 9,
+      "value": 0.8293565101044788,
+      "params": {
+        "max_depth": 5,
+        "learning_rate": 0.17244932349602243,
+        "min_child_weight": 1.7964325184672756,
+        "subsample": 0.7587948587257435,
+        "colsample_bytree": 0.7135681866731614,
+        "reg_lambda": 2.1150972021685583
+      },
+      "n_estimators": 201,
+      "duration_seconds": 2.856095
+    }
+  ]
+}

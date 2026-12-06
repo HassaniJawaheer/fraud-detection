@@ -1,0 +1,7 @@
+data_path: data/raw/creditcard.csv
+artifact_dir: artifacts
+seed: 42
+threshold: 0.5
+n_trials: 10
+timeout: 300
+n_jobs: 2
