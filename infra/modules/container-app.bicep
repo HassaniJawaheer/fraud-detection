@@ -10,7 +10,7 @@ param tags object
 param appName string = 'fraud-api'
 
 param minReplicas int = 0
-param maxReplicas int = 2
+param maxReplicas int = 3
 
 var targetPort = 8000
 var healthPath = '/health'

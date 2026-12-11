@@ -66,7 +66,7 @@ resource acaEnvironment 'Microsoft.App/managedEnvironments@2024-03-01' = {
 
   properties: {
     appLogsConfiguration: {
-      destination: 'none'
+      destination: null
     }
 
     workloadProfiles: [

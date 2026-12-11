@@ -8,3 +8,4 @@ artifacts/model.ubj
 conf/local/*
 !conf/local/.gitkeep
 logs/
+infra/main.json

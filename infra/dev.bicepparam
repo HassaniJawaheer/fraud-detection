@@ -4,5 +4,5 @@ param location = 'francecentral'
 param projectName = 'fraud-detection'
 param environmentName = 'dev'
 
-param deployApp = false
+param deployApp = true
 param imageName = 'fraud-api:v1'
