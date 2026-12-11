@@ -1,6 +1,6 @@
 # Détection de fraude bancaire
 
-Projet Python 3.12 : un pipeline Kedro, un XGBClassifier CPU et une API FastAPI. Deployé sur  Azure.
+Projet Python 3.12 : un pipeline Kedro, un XGBClassifier CPU et une API FastAPI. Déployé sur Azure Container Apps.
 
 ## Installation et entraînement
 
@@ -72,6 +72,10 @@ docker run --rm -e PORT=8080 -p 8080:8080 fraud-api:local
 ```
 
 L'image contient uniquement ce qui est nécessaire pour lancer l'API avec le modèle entraîné, sans le pipeline d'entraînement, l'optimisation ni les données.
+
+## Déploiement Azure
+
+Les fichiers Bicep du déploiement se trouvent dans [infra/](infra/). Le fichier `main.bicep` assemble les modules de `infra/modules/`, et `dev.bicepparam` contient les paramètres de l'environnement de développement.
 
 ## Données
 
